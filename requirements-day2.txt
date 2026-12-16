@@ -1,0 +1,3 @@
+# EvidenceIQ Day 2: lightweight CPU embedding model; Python 3.13 supported.
+# Keeps Day 1 dependencies unchanged. FastEmbed installs NumPy and ONNX Runtime.
+fastembed==0.9.1
