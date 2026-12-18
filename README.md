@@ -63,7 +63,7 @@ flowchart TD
 |---|---:|
 | Source documents | 2 |
 | PDF pages | 112 |
-| Indexed chunks | 333 |
+| Indexed chunks | 223 |
 | Embedding dimensions | 384 |
 | Evaluation cases | 10 |
 | Passed cases | 10 |
