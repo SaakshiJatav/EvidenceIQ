@@ -222,6 +222,26 @@ Raw documents, generated embeddings, virtual environments, caches, and environme
 
 ---
 
+## 📸 Application Screenshots
+
+### 🖥️ Interactive Research Dashboard
+
+![Research Dashboard](screenshots/evidenceiq-dashboard.png)
+
+### 🧠 AI-Generated Answer
+
+![AI-Generated Answer](screenshots/evidenceiq-generated-answer.png)
+
+### 🔎 Page-Level Source Citations
+
+![Source Citations](screenshots/evidenceiq-source-citations.png)
+
+### 🛡️ Insufficient-Evidence Detection
+
+![Insufficient-Evidence Detection](screenshots/evidenceiq-insufficient-evidence.png)
+
+---
+
 ## 🚀 Installation and Usage
 
 ### 1. Clone the Repository
